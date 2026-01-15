@@ -1,0 +1,69 @@
+:root {
+  --green-400: hsl(176, 50%, 47%);
+  --green-700: hsl(176, 72%, 28%);
+  --black: hsl(0, 0%, 0%);
+  --gray-500: hsl(0, 0%, 48%);
+  --gray-border: hsl(0, 0%, 85%);
+  --gray-light: hsl(0, 0%, 96%);
+}
+
+* {
+  font-family: 'Commissioner', Arial, Helvetica, sans-serif;
+  margin: 0;
+}
+
+body {
+  background-color: var(--gray-light);
+}
+
+main {
+  max-width: 50%;
+  min-width: 400px;
+  margin: 0 auto;
+  transform: translateY(-100px);
+}
+
+section, dialog {
+  background-color: white;
+  border-radius: 0.5rem;
+  border: 1px solid var(--gray-border);
+  padding: 3em;
+  margin-bottom: 1.25rem;
+}
+
+dialog {
+  position: fixed;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);    
+  scrollbar-width: none;
+  -ms-overflow-style: none;  
+} dialog::-webkit-scrollbar {
+  display: none;      
+} dialog::backdrop {
+  background: rgba(0, 0, 0, 0.5);
+}
+
+h1 {
+  font-size: 28px;
+  margin-bottom: 0.5em;
+}
+
+h2 {
+  font-size: 22px;
+  margin-bottom: 1.5em;
+}
+
+p {
+  color: var(--gray-500);
+  line-height: 1.8rem;
+}
+
+input[type=number] {
+  appearance: textfield;
+}
+input[type=number]::-webkit-outer-spin-button,
+input[type=number]::-webkit-inner-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}

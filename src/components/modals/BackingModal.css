@@ -1,0 +1,32 @@
+.backing-modal {
+  max-width: 50%;
+  min-width: 400px;
+  height: 550px;
+  box-sizing: border-box;
+}
+
+.backing-modal h2 {
+  margin-bottom: 1rem;
+}
+.modal-intro {
+  margin-bottom: 2em;
+}
+
+.close-modal-btn {
+  background: none;
+  border: none;
+  
+  position: absolute;
+  top: 2em;
+  right: 2em;
+  cursor: pointer;
+} 
+.close-modal-icon:hover {
+  background-image: url('/images/icon-close-modal-hover.svg');
+}
+
+@media (max-width: 1100px) {
+  .close-modal-btn {
+    top: 3em;
+  }
+}

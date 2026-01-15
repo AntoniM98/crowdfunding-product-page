@@ -1,0 +1,40 @@
+.hamburger-menu-btn {
+  background: none;
+  border: none;
+  cursor: pointer;
+  z-index: 3;
+}
+
+.overlay {
+  background: linear-gradient(180deg, rgba(0, 0, 0, 0.8), rgba(0, 0, 0, 0));
+  position: fixed;
+  inset: 0;
+  z-index: 2;
+}
+
+.mobile-nav-link-container {
+  background-color: var(--gray-light);
+  border-radius: 0.5rem;
+  overflow: hidden;
+  width: 60%;
+  min-width: 400px;
+
+  display: flex;
+  flex-direction: column;
+  row-gap: 1px;
+
+  position: fixed;
+  top: 100px;
+  left: 50%;
+  transform: translateX(-50%);
+} 
+
+.mobile-nav-link {
+  background-color: white;
+  color: var(--black);
+  font-weight: 500;
+  padding: 1.5em;
+  text-decoration: none;
+} .mobile-nav-link:hover {
+  text-decoration: underline;
+}

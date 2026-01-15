@@ -1,0 +1,63 @@
+.intro-section {
+  position: relative;
+  text-align: center;
+}
+
+.mastercraft-logo {
+  position: absolute;
+  top: 0;
+  left: 50%;
+  transform: translate(-50%, -50%);
+}
+
+.button-container {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 2em;
+}
+
+/* See App.css for .btn-primary */
+
+.bookmark-btn {
+  position: relative;
+  background-color: var(--gray-light);
+  color: var(--gray-500);
+  border-radius: 0 100px 100px 0;
+} .bookmark-btn:hover .bookmark-icon {
+  opacity: 0.5;
+}
+
+.bookmark-btn.bookmarked {
+  color: var(--green-700);
+}
+
+.bookmark-icon {
+  position: absolute;
+  top: 0;
+  left: 0;
+  transform: translateX(-50%);
+
+  height: 100%;
+  width: auto;
+  transition: 0.2s;
+}
+
+@media (max-width: 1100px) {
+  .button-container .btn-primary {
+    flex: 1;
+    margin-right: 0.75em;
+  }
+
+  .button-container .bookmark-btn {
+    background: none;
+    padding: 0;
+  }
+  .bookmark-text {
+    display: none;
+  }
+  .bookmark-icon {
+    position: relative;
+    transform: translateX(0);
+    cursor: pointer;
+  }
+}

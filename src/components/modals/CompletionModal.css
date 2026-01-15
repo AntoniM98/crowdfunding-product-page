@@ -1,0 +1,17 @@
+.completion-modal {
+  max-width: 30%;
+  min-width: 400px;
+  box-sizing: border-box;
+}
+
+.completion-modal-content {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+}
+
+.completion-modal-content h2 {
+  margin-top: 2rem;
+  margin-bottom: 1rem;
+}

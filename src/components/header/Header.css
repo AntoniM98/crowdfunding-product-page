@@ -1,0 +1,42 @@
+header {
+  position: relative;
+}
+
+.hero-image {
+  width: 100%;
+  height: auto;
+  min-height: 300px;
+  display: block;
+  object-fit: cover;
+}
+
+.desktop-nav, .mobile-nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  position: absolute;
+  top: 3em;
+  left: 10%;
+  right: 10%;
+}
+
+.logo {
+  z-index: 3;
+}
+
+@media (min-width: 901px) {
+  .mobile-nav {
+    display: none;
+  }
+}
+
+@media (max-width: 900px) {
+  .desktop-nav {
+    display: none;
+  }
+
+  .mobile-nav {
+    display: flex;
+  }
+}
